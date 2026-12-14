@@ -81,22 +81,11 @@ Instala las dependencias necesarias:
 
 pip install -r requirements.txt
 
-Configura la base de datos en settings.py:
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'VideoGames',
-        'USER': 'root',
-        'PASSWORD': '',
-        'HOST': 'localhost',
-        'PORT': '3306',
-    }
-}
+Configura las variables de entorno: copia Libreria_VideoGames/.env.example como Libreria_VideoGames/.env y completa los valores (clave secreta de Django y datos de conexión a MySQL).
 
 Ejecuta las migraciones:
 
-python manage.py makemigrations
+cd Libreria_VideoGames
 python manage.py migrate
 
 Inicia el servidor:
